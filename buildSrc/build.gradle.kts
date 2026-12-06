@@ -9,7 +9,7 @@ repositories {
 dependencies {
     implementation("com.github.javaparser:javaparser-core:3.28.2")
     implementation("com.squareup:kotlinpoet:2.4.0")
-    implementation("io.ktor:ktor-client-core:3.6.1")
+    implementation("io.ktor:ktor-client-core:3.6.2")
     implementation("io.ktor:ktor-client-cio:3.6.1")
 
     testImplementation("io.kotest:kotest-runner-junit5:6.2.7")
